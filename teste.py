@@ -1,0 +1,1 @@
+print('Hello World\nTeste git terminal VScode')
